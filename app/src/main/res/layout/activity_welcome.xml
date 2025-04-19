@@ -9,24 +9,29 @@
 
     <ImageView
         android:id="@+id/ivBackground"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
         android:scaleType="centerCrop"
-        android:src="@drawable/beach_background"
+        android:src="@drawable/vacance1"
+        android:adjustViewBounds="true"
+        android:importantForAccessibility="no"
         android:contentDescription="Background Image"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
+    <!-- Overlay dégradé premium -->
     <View
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="@drawable/gradient_overlay"
+        android:background="@drawable/gradient_overlay_premium"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
+
+
 
     <LinearLayout
         android:id="@+id/llTopBar"
@@ -51,6 +56,10 @@
             android:gravity="center"
             android:text="Voyagez Autrement"
             android:textColor="#FFFFFF"
+            android:shadowColor="#80000000"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="4"
             android:textSize="18sp"
             android:textStyle="bold" />
 
