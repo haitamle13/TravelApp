@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1080dp"
+    android:height="1920dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1920">
+    
+    <!-- Ciel -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M0,0h1080v960H0z" />
+    
+    <!-- Dégradé de ciel -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="M0,700h1080v260H0z" />
+    
+    <!-- Mer -->
+    <path
+        android:fillColor="#0288D1"
+        android:pathData="M0,960h1080v400H0z" />
+    
+    <!-- Plage -->
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M0,1360h1080v560H0z" />
+    
+    <!-- Soleil -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M800,200a100,100 0 1,0 200,0a100,100 0 1,0 -200,0" />
+    
+    <!-- Montagne gauche -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M-100,960 L300,500 L500,960 Z" />
+    
+    <!-- Montagne droite -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M600,960 L800,600 L1200,960 Z" />
+    
+    <!-- Palmier -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M300,1360 L320,1200 L340,1360 Z" />
+    
+    <!-- Feuilles de palmier -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M320,1200 C350,1150 400,1180 420,1170 C320,1190 320,1200 320,1200" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M320,1200 C290,1150 240,1180 220,1170 C320,1190 320,1200 320,1200" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M320,1200 C350,1130 380,1100 400,1120 C320,1170 320,1200 320,1200" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M320,1200 C290,1130 260,1100 240,1120 C320,1170 320,1200 320,1200" />
+    
+    <!-- Hutte de plage -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M700,1360 L650,1280 L750,1280 Z" />
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M670,1360 L670,1320 L730,1320 L730,1360 Z" />
+    
+    <!-- Nuages -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,300 C100,270 130,270 130,300 C130,270 160,270 160,300 C160,330 100,330 100,300" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M500,200 C500,170 530,170 530,200 C530,170 560,170 560,200 C560,230 500,230 500,200" />
+</vector>

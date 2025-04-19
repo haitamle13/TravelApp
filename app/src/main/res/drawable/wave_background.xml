@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/background_gradient" />
+    <item android:bottom="-450dp">
+        <shape android:shape="oval">
+            <solid android:color="#330D47A1" />
+            <size
+                android:width="900dp"
+                android:height="900dp" />
+        </shape>
+    </item>
+    <item android:bottom="-500dp" android:right="-200dp">
+        <shape android:shape="oval">
+            <solid android:color="#331976D2" />
+            <size
+                android:width="800dp"
+                android:height="800dp" />
+        </shape>
+    </item>
+    <item android:bottom="-550dp" android:left="-200dp">
+        <shape android:shape="oval">
+            <solid android:color="#3342A5F5" />
+            <size
+                android:width="700dp"
+                android:height="700dp" />
+        </shape>
+    </item>
+</layer-list>

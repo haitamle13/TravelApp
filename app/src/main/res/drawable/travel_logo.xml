@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Cercle de fond -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M120,120m-120,0a120,120 0,1 1,240 0a120,120 0,1 1,-240 0" />
+
+    <!-- Cercle intérieur -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M120,120m-100,0a100,100 0,1 1,200 0a100,100 0,1 1,-200 0" />
+
+    <!-- Montagne principale -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M60,180L120,80L180,180Z" />
+
+    <!-- Petite montagne -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M90,180L120,130L150,180Z" />
+
+    <!-- Soleil -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M120,60m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+
+    <!-- Nuage -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,70m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M175,80m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M145,80m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+
+    <!-- Tente -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M110,160L120,145L130,160Z" />
+
+    <!-- Arbre -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M80,160m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path
+        android:fillColor="#795548"
+        android:pathData="M80,170L80,180L83,180L83,170Z" />
+</vector>
