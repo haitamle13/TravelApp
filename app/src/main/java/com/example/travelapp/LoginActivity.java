@@ -168,7 +168,7 @@ public class LoginActivity extends AppCompatActivity {
         // Créer un dialogue Material Design pour la réinitialisation du mot de passe
         final TextInputEditText resetEmailInput = new TextInputEditText(this);
         resetEmailInput.setHint("Email");
-        resetEmailInput.setPadding(32, 32, 32, 32);
+        resetEmailInput.setPadding(32, 32, 32, 31);
         
         if (!TextUtils.isEmpty(etEmail.getText())) {
             resetEmailInput.setText(etEmail.getText().toString());
