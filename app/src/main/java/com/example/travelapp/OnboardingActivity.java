@@ -78,19 +78,19 @@ public class OnboardingActivity extends AppCompatActivity {
         onboardingItems = new ArrayList<>();
 
         OnboardingItem item1 = new OnboardingItem();
-        item1.setImageResId(R.drawable.onboarding1);
-        item1.setTitle("Planifiez vos voyages");
-        item1.setDescription("Découvrez des destinations populaires et créez votre itinéraire de voyage parfait.");
+        item1.setImageResId(R.drawable.vacance1);
+        item1.setTitle("Découvrez le monde");
+        item1.setDescription("Explorez des destinations de rêve et créez des souvenirs inoubliables pour toute la vie.");
 
         OnboardingItem item2 = new OnboardingItem();
-        item2.setImageResId(R.drawable.onboarding2);
-        item2.setTitle("Explorez des lieux uniques");
-        item2.setDescription("Trouvez des endroits fascinants et des activités passionnantes pour chaque destination.");
+        item2.setImageResId(R.drawable.vacance2);
+        item2.setTitle("Planifiez sans effort");
+        item2.setDescription("Organisez votre voyage idéal avec notre application intuitive et nos recommandations personnalisées.");
 
         OnboardingItem item3 = new OnboardingItem();
-        item3.setImageResId(R.drawable.onboarding3);
-        item3.setTitle("Voyagez sans souci");
-        item3.setDescription("Profitez d'une expérience de voyage sans stress avec notre application de planification complète.");
+        item3.setImageResId(R.drawable.vacance3);
+        item3.setTitle("Vivez l'aventure");
+        item3.setDescription("Profitez pleinement de chaque moment de votre voyage grâce à nos conseils d'initier et astuces locales.");
 
         onboardingItems.add(item1);
         onboardingItems.add(item2);

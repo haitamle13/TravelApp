@@ -4,9 +4,35 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/wave_background"
     android:animateLayoutChanges="true"
     tools:context=".LoginActivity">
+
+    <!-- Image de fond plage en plein écran -->
+    <ImageView
+        android:id="@+id/bgPlage"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/plage"
+        android:adjustViewBounds="true"
+        android:importantForAccessibility="no"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Overlay dégradé sombre pour lisibilité -->
+    <View
+        android:id="@+id/loginOverlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/gradient_overlay_dark"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Le reste du contenu vient ici -->
 
     <ImageView
         android:id="@+id/ivBackArrow"
@@ -32,6 +58,7 @@
         android:layout_marginEnd="24dp"
         android:text="Bienvenue"
         style="@style/TitleTextStyle"
+        android:textColor="#FFFFFF"
         android:elevation="8dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -46,6 +73,7 @@
         android:layout_marginEnd="24dp"
         android:text="Connectez-vous pour accéder à votre compte"
         style="@style/SubtitleTextStyle"
+        android:textColor="#F5F5F5"
         android:elevation="8dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -58,9 +86,11 @@
         android:layout_marginTop="32dp"
         android:layout_marginEnd="24dp"
         style="@style/CardStyle"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="8dp"
-        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="12dp"
+        app:cardBackgroundColor="#CCFFFFFF"
+        app:cardPreventCornerOverlap="true"
+        app:cardUseCompatPadding="true"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tvLoginSubtitle">
@@ -124,7 +154,11 @@
                 android:layout_marginTop="24dp"
                 style="@style/PrimaryButtonStyle"
                 android:text="Connexion"
-                app:cornerRadius="8dp"
+                android:background="@drawable/button_gradient"
+                android:elevation="6dp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                app:cornerRadius="24dp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/tilPassword" />
